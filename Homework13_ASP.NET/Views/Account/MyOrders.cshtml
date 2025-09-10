@@ -1,0 +1,14 @@
+﻿@model IEnumerable<MyAuthApp.Models.Order>
+
+<h2>Мои заказы</h2>
+<table>
+    <thead>
+        <tr><th>Id</th><th>Product</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var o in Model)
+        {
+            <tr><td>@o.Id</td><td>@o.Product</td></tr>
+        }
+    </tbody>
+</table>
